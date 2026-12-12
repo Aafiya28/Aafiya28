@@ -49,8 +49,11 @@
 
 ### 📊 GitHub Activity
 
+### 📊 GitHub Activity
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Aafiya28&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Aafiya28&background=FFFFFF&border=E4E2E2&stroke=E4E2E2&ring=F97316&fire=F97316&currStreakNum=EA580C&sideNums=1F2937&currStreakLabel=EA580C&sideLabels=4B5563&dates=6B7280" alt="GitHub Streak" />
+ 
   <br />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aafiya28&theme=tokyo-night&hide_border=true" alt="Aafiya's Contribution Graph" />
 </p>
