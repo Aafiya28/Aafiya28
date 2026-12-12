@@ -1,43 +1,60 @@
 <h1 align="center">Hi 👋, I'm Aafiya Afroz</h1>
-<h3 align="center">Software Development Engineer (SDE-1) | Java & DSA | Full-Stack Web Developer</h3>
+<h3 align="center">A passionate Software Developer from India</h3>
 
-<p align="center">
-  <a href="mailto:aafiyaafroz97@gmail.com"><img src="https://img.shields.io/badge/Email-aafiyaafroz97%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/aafiya-afroz/"><img src="https://img.shields.io/badge/LinkedIn-Aafiya_Afroz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/GitHub-Aafiya28-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+- 🚀 Actively applying for Software Developer roles | Enhancing DSA & Full-Stack Web Development skills
+- 🌱 I’m currently learning **Java & Data Structures & Algorithm**
+- 👯 I’m looking to collaborate on **Full Stack Web Development Projects**
+- 💬 Ask me about **JavaScript, TypeScript, React, Angular, HTML/CSS, and Java**
+
+<br />
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+  <a href="https://www.linkedin.com/in/aafiya-afroz/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="30" />
+  </a>
 </p>
 
----
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+  <a href="https://angular.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="angular" width="40" height="40" hspace="8" vspace="5"/></a>
+  <a href="https://angularjs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40" hspace="8" vspace="5"/></a>
+  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40" hspace="8" vspace="5"/></a>
+  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40" hspace="8" vspace="5"/></a>
+  <a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40" hspace="8" vspace="5"/></a>
+  <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40" hspace="8" vspace="5"/></a>
+<a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40" hspace="8" vspace="5"/></a>
+<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" hspace="8" vspace="5"/></a>
+<a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" hspace="8" vspace="5"/></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" hspace="8" vspace="5"/></a>
+<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40" hspace="8" vspace="5"/></a>
+<a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40" hspace="8" vspace="5"/></a>
+<a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40" hspace="8" vspace="5"/></a>
+<a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40" hspace="8" vspace="5"/></a>
+<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40" hspace="8" vspace="5"/></a>
+</p>
 
-### 🧑‍💻 About Me
-- 🎯 **Target Role:** Actively seeking **Software Development Engineer (SDE-1)** and **Full-Stack Software Engineer** roles.
-- 🧠 **Problem Solving & DSA:** Practising algorithmic problem-solving in **Java**, focusing on time/space complexity optimization, sliding window, two pointers, greedy algorithms, recursion, trees, graphs, and dynamic programming.
-- 🏛️ **Engineering Fundamentals:** Grounded in **Object-Oriented Programming (OOP)**, **Low-Level Design (LLD)**, **DBMS**, **Operating Systems**, and **RESTful API** design.
-- 🛠️ **Builder Mindset:** Passionate about turning ideas into working full-stack products with clean UI, responsive state management, and reliable backend APIs.
+<br />
 
----
+<!-- <p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs?username=aafiya28&show_icons=true&locale=en&layout=compact" alt="top languages" height="165" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=aafiya28&show_icons=true&locale=en" alt="github stats" height="165" />
+</p>  -->
 
-### 🛠️ Technical Stack
-
-- **Core Languages:** `Java` · `C++` · `JavaScript (ES6+)` · `TypeScript` · `Python` · `SQL`
-- **Problem Solving & CS:** `Data Structures & Algorithms` · `OOP` · `Low-Level Design` · `DBMS` · `Operating Systems`
-- **Frontend:** `React.js` · `Angular` · `HTML5` · `CSS3`
-- **Backend & Databases:** `Node.js` · `Express.js` · `Django` · `REST APIs` · `MongoDB` · `MySQL`
-- **Developer Tools:** `Git` · `GitHub` · `VS Code`
-
----
-
-### 🚀 Featured Projects
-
-- **[AdminCart](https://github.com/Aafiya28/AdminCart)** — *MERN Stack Product Management Dashboard*  
-  Engineered a full-stack admin portal supporting complete CRUD workflows, RESTful API integration, structured state updates, and responsive dark/light theme toggling (`React.js`, `Node.js`, `Express.js`, `MongoDB`).
-- **Extension Mate** — *Productivity Browser Extension*  
-  Built a lightweight browser new-tab extension with persistent local state for daily focus tracking, task management, time-aware greetings, and dynamic backgrounds (`React.js`, `JavaScript`, `HTML5`, `CSS3`).
----
+<p align="center">
+  <img src="https://github-readme-stats-anurag.vercel.app/api/top-langs?username=aafiya28&show_icons=true&locale=en&layout=compact" alt="top languages" height="165" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats-anurag.vercel.app/api?username=aafiya28&show_icons=true&hide_rank=true&locale=en" alt="github stats" height="165" />
+</p>
 
 ### 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Aafiya28&show_icons=true&theme=tokyonight&hide_border=true" alt="Aafiya's GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=Aafiya28&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aafiya28&theme=orange" alt="streak stats" />
 </p>
