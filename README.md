@@ -23,6 +23,11 @@
   <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/aafiya-afroz/"><img src="https://img.shields.io/badge/LinkedIn-Aafiya_Afroz-2563EB?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/GitHub-Aafiya28-0284C7?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" /></a>
+</p>
 ---
 
 ### 🧑‍💻 About Me
