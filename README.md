@@ -15,6 +15,14 @@
   <a href="https://github.com/Aafiya28"><img src="https://custom-icon-badges.demolab.com/badge/Aafiya28-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
+<p align="center">
+  <a href="mailto:aafiyaafroz97@gmail.com"><img src="https://img.shields.io/badge/-Email-EA580C?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/aafiya-afroz/"><img src="https://img.shields.io/badge/-LinkedIn-F97316?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
 ---
 
 ### 🧑‍💻 About Me
