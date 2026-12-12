@@ -6,6 +6,10 @@
 - 👯 I’m looking to collaborate on **Full Stack Web Development Projects**
 - 💬 Ask me about **JavaScript, TypeScript, React, Angular, HTML/CSS, and Java**
 
+ - 🎯 **Target Role:** Actively seeking **Software Development Engineer (SDE-1)** and **Full-Stack Software Engineer** roles.
+- 🧠 **Problem Solving & DSA:** Practising algorithmic problem-solving in **Java**, focusing on time/space complexity optimization, sliding window, two pointers, greedy algorithms, recursion, trees, graphs, and dynamic programming.
+- 🏛️ **Engineering Fundamentals:** Grounded in **Object-Oriented Programming (OOP)**, **Low-Level Design (LLD)**, **DBMS**, **Operating Systems**, and **RESTful API** design.
+- 🛠️ **Builder Mindset:** Passionate about turning ideas into working full-stack products with clean UI, responsive state management, and reliable backend APIs.
 <br />
 
 <h3 align="left">Connect with me:</h3>
