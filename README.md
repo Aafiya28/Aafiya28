@@ -54,11 +54,26 @@
 
 ### 📊 GitHub Activity
 
-### 📊 GitHub Activity
-
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Aafiya28&background=FFFFFF&border=E4E2E2&stroke=E4E2E2&ring=F97316&fire=F97316&currStreakNum=EA580C&sideNums=1F2937&currStreakLabel=EA580C&sideLabels=4B5563&dates=6B7280" alt="GitHub Streak" />
  
   <br />
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aafiya28&theme=tokyo-night&hide_border=true" alt="Aafiya's Contribution Graph" />
+</p>
+
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[AdminCart](https://github.com/Aafiya28/AdminCart)** | Full-stack admin dashboard supporting complete CRUD workflows, RESTful API integration, structured state updates, and dark/light theme toggling. | `React.js` `Node.js` `Express.js` `MongoDB` |
+| **Extension Mate** | Lightweight browser new-tab extension with persistent local state for daily focus tracking, task management, time-aware greetings, and dynamic backgrounds. | `React.js` `JavaScript` `HTML5` `CSS3` |
+| **Job Portal Application** | Full-stack recruitment platform enabling candidates to search/apply for roles and recruiters to post openings and manage applications. | `Python` `Django` `JavaScript` `HTML5` `CSS3` |
+
+<br />
+
+### 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Aafiya28&background=FFFFFF&border=FDBA74&stroke=FED7AA&ring=EA580C&fire=EA580C&currStreakNum=EA580C&sideNums=181717&currStreakLabel=EA580C&sideLabels=4B5563&dates=6B7280" alt="GitHub Streak" />
 </p>
