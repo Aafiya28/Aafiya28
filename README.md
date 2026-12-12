@@ -2,37 +2,21 @@
 <h3 align="center">Software Development Engineer (SDE-1) | Java & DSA | Full-Stack Web Developer</h3>
 
 <p align="center">
-  <a href="mailto:aafiyaafroz97@gmail.com"><img src="https://img.shields.io/badge/Email-aafiyaafroz97%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/aafiya-afroz/"><img src="https://img.shields.io/badge/LinkedIn-Aafiya_Afroz-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/GitHub-Aafiya28-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <a href="mailto:aafiyaafroz97@gmail.com"><img src="https://custom-icon-badges.demolab.com/badge/aafiyaafroz97%40gmail.com-EA580C?style=for-the-badge&logo=mail&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/aafiya-afroz/"><img src="https://custom-icon-badges.demolab.com/badge/Aafiya_Afroz-F97316?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://github.com/Aafiya28"><img src="https://custom-icon-badges.demolab.com/badge/Aafiya28-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <a href="mailto:aafiyaafroz97@gmail.com"><img src="https://img.shields.io/badge/-Email-EA580C?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/aafiya-afroz/"><img src="https://img.shields.io/badge/LinkedIn-Aafiya_Afroz-2563EB?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" /></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/aafiya-afroz/"><img src="https://img.shields.io/badge/-LinkedIn-F97316?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/GitHub-Aafiya28-0284C7?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" /></a>
 </p>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/aafiya-afroz/"><img src="https://img.shields.io/badge/LinkedIn-Aafiya_Afroz-2563EB?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" /></a>
   &nbsp;&nbsp;
   <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/GitHub-Aafiya28-0284C7?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" /></a>
 </p>
+
 ---
 
 ### 🧑‍💻 About Me
 - 🎯 **Target Role:** Actively seeking **Software Development Engineer (SDE-1)** and **Full-Stack Software Engineer** roles.
-- 🧠 **Problem Solving & DSA:** Practising algorithmic problem-solving in **Java**, focusing on time/space complexity optimization, sliding window, two pointers, greedy algorithms, recursion, trees, graphs, and dynamic programming.
+- 🧠 **Problem Solving & DSA:** Practising algorithmic problem-solving in **Java**, focusing on time/space complexity optimization,
 - 🏛️ **Engineering Fundamentals:** Grounded in **Object-Oriented Programming (OOP)**, **Low-Level Design (LLD)**, **DBMS**, **Operating Systems**, and **RESTful API** design.
 - 🛠️ **Builder Mindset:** Passionate about turning ideas into working full-stack products with clean UI, responsive state management, and reliable backend APIs.
 
