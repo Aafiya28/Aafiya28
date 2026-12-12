@@ -11,9 +11,11 @@
 
 ### 🧑‍💻 About Me
 - 🎯 **Target Role:** Actively seeking **Software Development Engineer (SDE-1)** and **Full-Stack Software Engineer** roles.
-- 🧠 **Problem Solving & DSA:** Practising algorithmic problem-solving in **Java**, focusing on time/space complexity optimization,
+  
+- 🧠 **Problem Solving & DSA:** Practising algorithmic problem-solving in **Java**, focusing on time/space complexity optimization.
+  
 - 🏛️ **Engineering Fundamentals:** Grounded in **Object-Oriented Programming (OOP)**, **Low-Level Design (LLD)**, **DBMS**, **Operating Systems**, and **RESTful API** design.
-- 
+
 - 🛠️ **Builder Mindset:** Passionate about turning ideas into working full-stack products with clean UI, responsive state management, and reliable backend APIs.
 
 ---
