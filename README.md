@@ -45,9 +45,6 @@
   Engineered a full-stack admin portal supporting complete CRUD workflows, RESTful API integration, structured state updates, and responsive dark/light theme toggling (`React.js`, `Node.js`, `Express.js`, `MongoDB`).
 - **Extension Mate** — *Productivity Browser Extension*  
   Built a lightweight browser new-tab extension with persistent local state for daily focus tracking, task management, time-aware greetings, and dynamic backgrounds (`React.js`, `JavaScript`, `HTML5`, `CSS3`).
-- **Job Portal Application** — *Full-Stack Recruitment Platform*  
-  Developed role-based workflows allowing candidates to search/apply for roles and recruiters to post openings and track applications (`Python`, `Django`, `JavaScript`, `HTML5`, `CSS3`).
-
 ---
 
 ### 📊 GitHub Activity
