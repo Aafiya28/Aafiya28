@@ -6,11 +6,6 @@
   &nbsp;&nbsp;
   <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/GitHub-Aafiya28-0284C7?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" /></a>
 </p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/aafiya-afroz/"><img src="https://img.shields.io/badge/LinkedIn-Aafiya_Afroz-2563EB?style=for-the-badge&labelColor=0F172A&logo=linkedin&logoColor=white" /></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Aafiya28"><img src="https://img.shields.io/badge/GitHub-Aafiya28-0284C7?style=for-the-badge&labelColor=0F172A&logo=github&logoColor=white" /></a>
-</p>
 
 ---
 
@@ -18,6 +13,7 @@
 - 🎯 **Target Role:** Actively seeking **Software Development Engineer (SDE-1)** and **Full-Stack Software Engineer** roles.
 - 🧠 **Problem Solving & DSA:** Practising algorithmic problem-solving in **Java**, focusing on time/space complexity optimization,
 - 🏛️ **Engineering Fundamentals:** Grounded in **Object-Oriented Programming (OOP)**, **Low-Level Design (LLD)**, **DBMS**, **Operating Systems**, and **RESTful API** design.
+- 
 - 🛠️ **Builder Mindset:** Passionate about turning ideas into working full-stack products with clean UI, responsive state management, and reliable backend APIs.
 
 ---
