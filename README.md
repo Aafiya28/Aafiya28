@@ -46,24 +46,6 @@
 
 ### 🚀 Featured Projects
 
-- **[AdminCart](https://github.com/Aafiya28/AdminCart)** — *MERN Stack Product Management Dashboard*  
-  Engineered a full-stack admin portal supporting complete CRUD workflows, RESTful API integration, structured state updates, and responsive dark/light theme toggling (`React.js`, `Node.js`, `Express.js`, `MongoDB`).
-- **Extension Mate** — *Productivity Browser Extension*  
-  Built a lightweight browser new-tab extension with persistent local state for daily focus tracking, task management, time-aware greetings, and dynamic backgrounds (`React.js`, `JavaScript`, `HTML5`, `CSS3`).
----
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Aafiya28&background=FFFFFF&border=E4E2E2&stroke=E4E2E2&ring=F97316&fire=F97316&currStreakNum=EA580C&sideNums=1F2937&currStreakLabel=EA580C&sideLabels=4B5563&dates=6B7280" alt="GitHub Streak" />
- 
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aafiya28&theme=tokyo-night&hide_border=true" alt="Aafiya's Contribution Graph" />
-</p>
-
-
-### 🚀 Featured Projects
-
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **[AdminCart](https://github.com/Aafiya28/AdminCart)** | Full-stack admin dashboard supporting complete CRUD workflows, RESTful API integration, structured state updates, and dark/light theme toggling. | `React.js` `Node.js` `Express.js` `MongoDB` |
