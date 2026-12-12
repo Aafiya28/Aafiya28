@@ -48,7 +48,7 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Aafiya28&show_icons=true&theme=orange" alt="Aafiya's GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=Aafiya28&theme=orange" alt="GitHub Streak" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aafiya28&theme=orange" alt="streak stats" />
+  <!-- <img src="https://github-readme-streak-stats.herokuapp.com/?user=aafiya28&theme=orange" alt="streak stats" /> -->
 </p>
 
 <p align="center">
